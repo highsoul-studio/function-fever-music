@@ -1,0 +1,14 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "function-fever",
+  "owner": { "name": "HIGHSOUL STUDIO", "url": "https://functionfever.highsoulstudio.com" },
+  "metadata": { "description": "Free background music from Function Fever for AI assistants." },
+  "plugins": [
+    {
+      "name": "function-fever-music",
+      "source": "./plugins/function-fever-music",
+      "description": "Find free Function Fever tracks for a video, stream, game or podcast, download the MP3, cut it on bar lines and get the credit line.",
+      "category": "media"
+    }
+  ]
+}

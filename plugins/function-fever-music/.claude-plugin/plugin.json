@@ -1,0 +1,11 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "function-fever-music",
+  "version": "1.0.0",
+  "description": "Free background music from Function Fever: search by mood and use, download the MP3, cut it on bar lines, and post with the credit line.",
+  "author": { "name": "HIGHSOUL STUDIO", "url": "https://functionfever.highsoulstudio.com" },
+  "homepage": "https://functionfever.highsoulstudio.com/#/ai",
+  "repository": "https://github.com/highsoul-studio/function-fever-music",
+  "license": "MIT",
+  "keywords": ["music", "background music", "video", "mcp", "royalty free"]
+}
