@@ -8,7 +8,22 @@ This repository is a Claude Code plugin marketplace. The plugin connects your as
 
 ## Install
 
-In Claude Code:
+The easiest way: copy this prompt (the copy button is at the top right of the box) and paste it into Claude Code, the Claude app, Cursor or any AI assistant. It is the same prompt as the "Copy install prompt" button on the website.
+
+```text
+Install the Function Fever free music plugin for me.
+
+Plugin: https://github.com/highsoul-studio/function-fever-music
+
+If you are Claude Code, run these two commands, then tell me to restart Claude Code:
+claude plugin marketplace add highsoul-studio/function-fever-music
+claude plugin install function-fever-music@function-fever
+
+If you are another AI assistant, add this remote MCP server (Streamable HTTP, no key needed): https://ff-api.kyeonghoautomation.com/mcp
+If you cannot add it yourself, tell me the exact steps for this app.
+```
+
+Or install it yourself. In Claude Code:
 
 ```
 /plugin marketplace add highsoul-studio/function-fever-music
