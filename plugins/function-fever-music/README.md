@@ -35,11 +35,22 @@ Ask in plain words, for example:
 - "Find calm music for a 30 second travel vlog and cut it to length."
 - "I need dark, tense music for a horror game trailer. Give me three options."
 
-The assistant searches the catalog, downloads the MP3 from Cloudflare storage, cuts and fades it on your computer, and gives you the credit line.
+The assistant searches the catalog, downloads the MP3 from Cloudflare storage, cuts and fades it on your computer, and gives you the credit block.
 
 ## Terms
 
-- Put the credit in the caption or description of every post: `Music: "<title>" by Function Fever, <YouTube link>`. The credit is the condition of the free license.
+- Put the credit block in the caption or description of every post. The assistant gives it to you in your language, the same block the website copies:
+
+  ```text
+  ────────────────────
+  Track title: <title>
+  Artist: FUNCTION FEVER
+  Source: https://www.youtube.com/watch?v=<id>
+  FUNCTION FEVER website: https://functionfever.highsoulstudio.com
+  ────────────────────
+  ```
+
+  The credit is the condition of the free license.
 - Do not use the music to train or fine-tune AI models.
 - Use a few tracks per project. Do not bundle most of the catalog into one work.
 

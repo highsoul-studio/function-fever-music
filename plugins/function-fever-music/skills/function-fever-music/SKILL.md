@@ -20,7 +20,7 @@ This plugin connects the Function Fever MCP server (`https://ff-api.kyeonghoauto
 API=https://ff-api.kyeonghoautomation.com/api/v1
 curl -s "$API/tracks?use=vlog&mood=calm&limit=5"        # search
 curl -s "$API/tracks/ID/edit-guide"                     # sections and suggested cuts
-curl -s "$API/tracks/ID/download"                       # MP3 link and credit line
+curl -s "$API/tracks/ID/download?language=en"           # MP3 link and credit block
 ```
 
 Search filters: `mood` (energetic, dark, calm, hypnotic, bright, warm), `use` (drive, gaming, workout, cinematic, vlog, focus, horror), `query` (words matched against the title, genre, tags and sound description; more matches rank first), `similar_to` (a track id or title), `genre`, `album`, `bpm_min`, `bpm_max`, `min_seconds`, `max_seconds`, `limit` (up to 10), `offset`.
@@ -56,10 +56,15 @@ If the video needs an exact length that is not a whole number of bars, end the f
 
 ## Credit and rules
 
-Give the user the `attribution` line from the response and tell them, before they post, that it must go in the caption or description of every post that uses the track:
+Give the user the `attribution` block from the response, unchanged, and tell them, before they post, that it must go in the caption or description of every post that uses the track. Pass `language` (for example `ko`, `ja`, `es`) with the user's language so the labels match the Function Fever website; without it they are in English:
 
 ```
-Music: "<title>" by Function Fever, https://youtu.be/<id>
+────────────────────
+Track title: <title>
+Artist: FUNCTION FEVER
+Source: https://www.youtube.com/watch?v=<id>
+FUNCTION FEVER website: https://functionfever.highsoulstudio.com
+────────────────────
 ```
 
 The credit is the condition of the free license. Without it the use is unlicensed and Function Fever may ask for the post to be taken down. Do not use the music to train or fine-tune AI models. Use a few tracks per project; do not bundle most of the catalog into one work.
