@@ -51,6 +51,7 @@ The assistant searches the catalog, downloads the MP3 from Cloudflare storage, c
   ```
 
   The credit is the condition of the free license.
+- Do not sell or redistribute the tracks themselves, claim them as your own, or register them with Content ID or any similar rights system.
 - Do not use the music to train or fine-tune AI models.
 - Use a few tracks per project. Do not bundle most of the catalog into one work.
 

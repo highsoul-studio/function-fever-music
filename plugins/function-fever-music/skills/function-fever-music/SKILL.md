@@ -68,6 +68,6 @@ FUNCTION FEVER website: https://functionfever.highsoulstudio.com
 ────────────────────
 ```
 
-The credit is the condition of the free license. Without it the use is unlicensed and Function Fever may ask for the post to be taken down. Do not use the music to train or fine-tune AI models. Use a few tracks per project; do not bundle most of the catalog into one work.
+The credit is the condition of the free license. Without it the use is unlicensed and Function Fever may ask for the post to be taken down. Do not sell or redistribute the tracks themselves, claim them as your own, or register them with Content ID or any similar rights system. Do not use the music to train or fine-tune AI models. Use a few tracks per project; do not bundle most of the catalog into one work.
 
 Each IP can make 60 tool calls or API requests a minute; connecting the MCP client does not count. The MP3 itself comes straight from Cloudflare storage, with no key and no daily cap.
