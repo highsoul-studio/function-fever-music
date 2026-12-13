@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "function-fever-music": {
+      "type": "http",
+      "url": "https://ff-api.kyeonghoautomation.com/mcp"
+    }
+  }
+}
